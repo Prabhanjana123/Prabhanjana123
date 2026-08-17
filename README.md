@@ -1,4 +1,13 @@
-## Hi there 👋
+<h1 align="center">👋 Hi, I'm Prabhanjana</h1>
+
+<p align="center">
+  🎓 CSE Student @ MIT Manipal &nbsp; | &nbsp; 🤖 AI/ML Enthusiast &nbsp; | &nbsp; 💻 Developer
+</p>
+
+<p align="center">
+  <i>Building projects • Solving problems • Learning AI</i>
+</p>
+
 
 <!--
 **Prabhanjana123/Prabhanjana123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
